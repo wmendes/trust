@@ -1,0 +1,7 @@
+interface:
+  display_name: "Trustless Work"
+  short_description: "Safe Trustless Work escrow integration guidance"
+  default_prompt: "Use $trustless-work to design or implement a safe Trustless Work escrow integration."
+
+policy:
+  allow_implicit_invocation: true
