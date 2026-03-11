@@ -1,0 +1,15 @@
+# OpenAI Codex CLI Metadata
+# This file provides enhanced presentation and behavior for OpenAI Codex CLI users.
+# It follows the OpenAI Codex skills specification while maintaining cross-platform compatibility.
+# Reference: https://developers.openai.com/codex/skills/
+
+# UI Presentation
+display_name: "Trustless Work Escrow"
+short_description: "Integrate escrow-as-a-service for stablecoin payments on Stellar"
+brand_color: "#4F46E5"  # Indigo color matching Trustless Work branding
+
+# Invocation Policy
+allow_implicit_invocation: true  # Allow Codex to auto-invoke when relevant
+
+# Tool Dependencies
+tools: []  # No MCP server dependencies currently

@@ -1,10 +1,42 @@
 # Trustless Work Skill
 
+[![Agent Skills Compatible](https://img.shields.io/badge/Agent%20Skills-Compatible-blue)](https://agentskills.io)
+
 Comprehensive Claude Code skill for integrating Trustless Work Escrow-as-a-Service (EaaS).
 
 ## Overview
 
 Trustless Work is an Escrow-as-a-Service platform built on Stellar (Soroban) for stablecoin escrow. This skill provides complete integration guidance for building non-custodial escrow flows with milestones, approvals, and disputes.
+
+## Platform Compatibility
+
+This skill uses the open [Agent Skills standard](https://agentskills.io/specification) and works with:
+
+- ✅ **Claude Code** - Install via `claude install <repo-url>` or place in `~/.claude/skills/`
+- ✅ **OpenAI Codex CLI** - Install via `codex install <repo-url>` or place in `.agents/skills/`
+- ✅ **Google Gemini CLI** - Install via `gemini install skill <repo-url>` or place in `.agents/skills/`
+- ✅ **Cursor** - Place in `.cursor/skills/` directory
+- ✅ **GitHub Copilot (VS Code)** - [Enable agent skills](https://code.visualstudio.com/docs/copilot/customization/agent-skills)
+- ✅ **Windsurf, Cline, Roo Code, and other compatible agents**
+
+### Installation
+
+**Claude Code:**
+```bash
+claude install https://github.com/wmendes/trustless-work-skill
+```
+
+**OpenAI Codex CLI / Gemini CLI:**
+```bash
+cd ~/.agents/skills
+git clone https://github.com/wmendes/trustless-work-skill
+```
+
+**Cursor:**
+```bash
+cd .cursor/skills
+git clone https://github.com/wmendes/trustless-work-skill
+```
 
 ## Skill Structure
 
